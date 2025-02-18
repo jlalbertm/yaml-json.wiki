@@ -6,3 +6,6 @@ L'acrònim recursiu YAML significa IAML Ain't Markup Language. Aquest llenguatge
 Els fitxers YAML tenen una estructura fàcil de llegir però amb una estructura molt estricte basada en l'ús de la indentació amb espais (sense l'ús de tabuladors).
 
 ## JSON
+
+### Descripció
+JSON (acrònim de JavaScript Object Notation) és un estàndard obert basat en text dissenyat per a intercanvi de dades llegible per humans. Deriva del llenguatge script JavaScript, per a representar estructures de dades simples i llistes associatives, anomenades objectes. Malgrat la seva relació amb el JavaScript, té implementacions per a gran part dels llenguatges de programació. Douglas Crockford va especificar i popularitzar el format JSON.
